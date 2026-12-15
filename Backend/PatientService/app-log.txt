@@ -1,0 +1,619 @@
+2026-12-07T20:59:54.103+05:30  INFO 5200 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Starting PatientServiceApplication using Java 17.0.4.1 with PID 5200 (C:\Users\HP\OneDrive\Desktop\JFS\Projects\Claim_Connect_Fullstack_React\Claim_Connect_Fullstack_React\Backend\PatientService\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\JFS\Projects\Claim_Connect_Fullstack_React\Claim_Connect_Fullstack_React\Backend\PatientService)
+2026-12-07T20:59:54.114+05:30  INFO 5200 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T20:59:54.206+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:1234
+2026-12-07T20:59:54.206+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=PatientService, profiles=[default], label=null, version=521f35fbbd04610dc7aa34a03ea175b121cdcc68, state=
+2026-12-07T20:59:54.210+05:30  INFO 5200 --- [PatientService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-07T20:59:54.211+05:30  INFO 5200 --- [PatientService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-07T20:59:55.403+05:30  INFO 5200 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T20:59:55.637+05:30  INFO 5200 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 221 ms. Found 1 JPA repository interface.
+2026-12-07T20:59:56.036+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=efe93715-b8c6-31c6-9ce3-51ffb03c3202
+2026-12-07T20:59:56.662+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 2002 (http)
+2026-12-07T20:59:56.685+05:30  INFO 5200 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T20:59:56.686+05:30  INFO 5200 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-07T20:59:56.788+05:30  INFO 5200 --- [PatientService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-07T20:59:56.789+05:30  INFO 5200 --- [PatientService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2577 ms
+2026-12-07T20:59:56.953+05:30  INFO 5200 --- [PatientService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T20:59:57.027+05:30  INFO 5200 --- [PatientService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.5.Final
+2026-12-07T20:59:57.082+05:30  INFO 5200 --- [PatientService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T20:59:57.531+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T20:59:57.578+05:30  INFO 5200 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T20:59:57.916+05:30  INFO 5200 --- [PatientService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@63520a9a
+2026-12-07T20:59:57.921+05:30  INFO 5200 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T20:59:58.000+05:30  WARN 5200 --- [PatientService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-07T20:59:58.026+05:30  INFO 5200 --- [PatientService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.36
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T20:59:59.200+05:30  INFO 5200 --- [PatientService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T20:59:59.301+05:30  INFO 5200 --- [PatientService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T21:00:00.013+05:30  WARN 5200 --- [PatientService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07T21:00:00.081+05:30  WARN 5200 --- [PatientService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-12-07T21:00:00.376+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'CLAIMREQUESTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-07T21:00:00.481+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'HOSPITALSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-07T21:00:00.528+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'INSURANCECOMPANYSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-07T21:00:00.614+05:30  INFO 5200 --- [PatientService] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-12-07T21:00:00.616+05:30  WARN 5200 --- [PatientService] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-07T21:00:01.648+05:30  INFO 5200 --- [PatientService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-07T21:00:01.684+05:30  WARN 5200 --- [PatientService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-07T21:00:01.759+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-07T21:00:01.793+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-07T21:00:01.798+05:30  INFO 5200 --- [PatientService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:00:01.814+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-07T21:00:01.814+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-07T21:00:01.814+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-07T21:00:01.814+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-07T21:00:01.815+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-07T21:00:01.815+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-07T21:00:01.816+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-07T21:00:02.168+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-07T21:00:02.171+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-07T21:00:02.174+05:30  INFO 5200 --- [PatientService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-07T21:00:02.176+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796657402176 with initial instances count: 3
+2026-12-07T21:00:02.182+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PATIENTSERVICE with eureka with status UP
+2026-12-07T21:00:02.183+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796657402183, current=UP, previous=STARTING]
+2026-12-07T21:00:02.185+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002: registering service...
+2026-12-07T21:00:02.226+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 2002 (http) with context path '/'
+2026-12-07T21:00:02.228+05:30  INFO 5200 --- [PatientService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 2002
+2026-12-07T21:00:02.262+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002 - registration status: 204
+2026-12-07T21:00:02.393+05:30  INFO 5200 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Started PatientServiceApplication in 10.835 seconds (process running for 12.227)
+2026-12-07T21:01:35.817+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07T21:01:35.822+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-07T21:01:35.828+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-12-07T21:01:40.239+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:01:40.421+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:01:43.890+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:01:43.904+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:01:46.200+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:01:46.464+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:01:47.800+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:01:47.804+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:01:47.904+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:02:42.558+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Rejecting claim with id: 1
+2026-12-07T21:04:06.503+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:04:06.621+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:04:06.698+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:04:06.857+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:05:01.832+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:09:24.546+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Pateint found for email: sailajakola@gmail.com
+2026-12-07T21:09:40.956+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:09:41.046+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:09:41.122+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:09:41.265+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:10:01.840+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:10:20.484+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Accepting claim with id: 2
+2026-12-07T21:10:50.841+05:30  INFO 5200 --- [PatientService] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+2026-12-07T21:10:50.856+05:30  INFO 5200 --- [PatientService] [Thread-1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application PATIENTSERVICE with eureka with status DOWN
+2026-12-07T21:10:50.857+05:30  INFO 5200 --- [PatientService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796658050857, current=DOWN, previous=UP]
+2026-12-07T21:10:50.857+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002: registering service...
+2026-12-07T21:10:50.869+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002 - registration status: 204
+2026-12-07T21:10:50.876+05:30  INFO 5200 --- [PatientService] [Thread-1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07T21:10:51.382+05:30  INFO 5200 --- [PatientService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-07T21:10:51.406+05:30  INFO 5200 --- [PatientService] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T21:10:51.423+05:30  INFO 5200 --- [PatientService] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-07T21:10:51.447+05:30  INFO 5200 --- [PatientService] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-07T21:10:51.449+05:30  INFO 5200 --- [PatientService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-07T21:10:54.464+05:30  INFO 5200 --- [PatientService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-07T21:10:54.486+05:30  INFO 5200 --- [PatientService] [Thread-1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002 - deregister  status: 200
+2026-12-07T21:10:54.488+05:30  INFO 5200 --- [PatientService] [Thread-1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2026-12-07T21:10:57.275+05:30  INFO 5200 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Starting PatientServiceApplication using Java 17.0.4.1 with PID 5200 (C:\Users\HP\OneDrive\Desktop\JFS\Projects\Claim_Connect_Fullstack_React\Claim_Connect_Fullstack_React\Backend\PatientService\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\JFS\Projects\Claim_Connect_Fullstack_React\Claim_Connect_Fullstack_React\Backend\PatientService)
+2026-12-07T21:10:57.275+05:30  INFO 5200 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T21:10:57.295+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:1234
+2026-12-07T21:10:57.296+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=PatientService, profiles=[default], label=null, version=521f35fbbd04610dc7aa34a03ea175b121cdcc68, state=
+2026-12-07T21:10:58.457+05:30  INFO 5200 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T21:10:58.488+05:30  INFO 5200 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 27 ms. Found 1 JPA repository interface.
+2026-12-07T21:10:58.729+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=efe93715-b8c6-31c6-9ce3-51ffb03c3202
+2026-12-07T21:10:58.911+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 2002 (http)
+2026-12-07T21:10:58.914+05:30  INFO 5200 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T21:10:58.917+05:30  INFO 5200 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-07T21:10:58.980+05:30  INFO 5200 --- [PatientService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-07T21:10:58.981+05:30  INFO 5200 --- [PatientService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1678 ms
+2026-12-07T21:10:59.088+05:30  INFO 5200 --- [PatientService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T21:10:59.098+05:30  INFO 5200 --- [PatientService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T21:10:59.148+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T21:10:59.151+05:30  INFO 5200 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-07T21:10:59.185+05:30  INFO 5200 --- [PatientService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ece6b14
+2026-12-07T21:10:59.185+05:30  INFO 5200 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-07T21:10:59.188+05:30  WARN 5200 --- [PatientService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-07T21:10:59.189+05:30  INFO 5200 --- [PatientService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0.36
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T21:10:59.302+05:30  INFO 5200 --- [PatientService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T21:10:59.322+05:30  INFO 5200 --- [PatientService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T21:10:59.515+05:30  WARN 5200 --- [PatientService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07T21:10:59.540+05:30  WARN 5200 --- [PatientService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-12-07T21:10:59.938+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'CLAIMREQUESTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-07T21:11:00.002+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'HOSPITALSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-07T21:11:00.063+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'INSURANCECOMPANYSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-07T21:11:00.122+05:30  INFO 5200 --- [PatientService] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-12-07T21:11:00.127+05:30  WARN 5200 --- [PatientService] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-07T21:11:00.772+05:30  INFO 5200 --- [PatientService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-07T21:11:00.801+05:30  WARN 5200 --- [PatientService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-07T21:11:00.861+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-07T21:11:00.866+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-07T21:11:00.867+05:30  INFO 5200 --- [PatientService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:11:00.867+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-07T21:11:00.868+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-07T21:11:00.868+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-07T21:11:00.868+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-07T21:11:00.868+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-07T21:11:00.869+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-07T21:11:00.869+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-07T21:11:00.930+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-07T21:11:00.930+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-07T21:11:00.931+05:30  INFO 5200 --- [PatientService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-07T21:11:00.931+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1796658060931 with initial instances count: 4
+2026-12-07T21:11:00.934+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PATIENTSERVICE with eureka with status UP
+2026-12-07T21:11:00.934+05:30  INFO 5200 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796658060934, current=UP, previous=STARTING]
+2026-12-07T21:11:00.934+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002: registering service...
+2026-12-07T21:11:00.939+05:30  INFO 5200 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 2002 (http) with context path '/'
+2026-12-07T21:11:00.943+05:30  INFO 5200 --- [PatientService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 2002
+2026-12-07T21:11:00.965+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002 - registration status: 204
+2026-12-07T21:11:01.154+05:30  INFO 5200 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Started PatientServiceApplication in 6.341 seconds (process running for 670.988)
+2026-12-07T21:11:01.161+05:30  INFO 5200 --- [PatientService] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-07T21:16:00.877+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:21:00.884+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:26:46.381+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07T21:26:46.383+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-07T21:26:46.414+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 31 ms
+2026-12-07T21:26:46.728+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:26:46.816+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 3
+2026-12-07T21:26:47.206+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:26:47.476+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 3
+2026-12-07T21:27:08.723+05:30  WARN 5200 --- [PatientService] [HikariPool-2 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Thread starvation or clock leap detected (housekeeper delta=3m39s250ms11µs300ns).
+2026-12-07T21:29:02.176+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Pateint found for email: chanduyalla@gmail.com
+2026-12-07T21:29:10.165+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:29:57.957+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-07T21:29:58.056+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-07T21:30:45.594+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 1
+2026-12-07T21:30:45.600+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-07T21:30:45.693+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 1
+2026-12-07T21:32:53.646+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Accepting claim with id: 3
+2026-12-07T21:33:33.584+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-07T21:33:33.702+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-07T21:33:33.735+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 1
+2026-12-07T21:33:33.831+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 1
+2026-12-07T21:34:10.173+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:35:00.047+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Pateint found for email: suryamouli@gmail.com
+2026-12-07T21:35:55.817+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:35:55.886+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:36:05.691+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:36:05.708+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:36:05.824+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:36:07.832+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:36:07.895+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:36:07.942+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:36:08.013+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:36:25.981+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Reverting claim with id: 4
+2026-12-07T21:39:10.180+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:39:36.508+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:36.586+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:36.658+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:36.768+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:41.763+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:41.843+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:41.844+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:41.923+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:43.252+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:43.341+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:43.357+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:43.523+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:45.294+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:45.363+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:39:45.392+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:39:45.486+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:09.087+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:09.183+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:09.215+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:09.333+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:10.692+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:10.794+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:10.800+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:10.894+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:11.886+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:11.957+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:11.985+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:12.099+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:12.989+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:13.088+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:13.112+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:13.194+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:42.149+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:42.213+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:46.008+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:46.010+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:46.097+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:49.255+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:49.319+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:40:49.336+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:40:49.418+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-10] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:44:10.190+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:49:10.193+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:53:45.576+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-2] com.patient.service.PatientServiceImpl   : Reverting claim with id: 4
+2026-12-07T21:54:10.205+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T21:54:45.835+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:54:45.936+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-5] com.patient.service.PatientServiceImpl   : Fetching patient with id: 4
+2026-12-07T21:54:46.143+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:54:46.246+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 4
+2026-12-07T21:54:59.249+05:30  INFO 5200 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Rejecting claim with id: 4
+2026-12-07T21:59:10.212+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:04:10.216+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:09:10.233+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:14:10.243+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:19:10.256+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:24:10.266+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:29:10.272+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:34:10.276+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:40:57.858+05:30  WARN 5200 --- [PatientService] [HikariPool-2 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Thread starvation or clock leap detected (housekeeper delta=3m47s978ms848µs).
+2026-12-07T22:42:28.259+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:52:26.049+05:30  WARN 5200 --- [PatientService] [HikariPool-2 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Thread starvation or clock leap detected (housekeeper delta=5m58s117ms31µs700ns).
+2026-12-07T22:52:56.378+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:57:56.394+05:30  INFO 5200 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-07T22:59:55.539+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-12-07T22:59:55.546+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application PATIENTSERVICE with eureka with status DOWN
+2026-12-07T22:59:55.546+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1796664595546, current=DOWN, previous=UP]
+2026-12-07T22:59:55.546+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002: registering service...
+2026-12-07T22:59:55.559+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07T22:59:55.666+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/} exception=I/O error on POST request for "http://localhost:8761/eureka/apps/PATIENTSERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/PATIENTSERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:91)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:597)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:216)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:490)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:174)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:141)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 21 more
+
+2026-12-07T22:59:55.667+05:30  WARN 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/PATIENTSERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+2026-12-07T22:59:55.712+05:30  INFO 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on POST request for "http://localhost:8761/eureka/apps/PATIENTSERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on POST request for "http://localhost:8761/eureka/apps/PATIENTSERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.register(RestTemplateEurekaHttpClient.java:87)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56)
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828)
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125)
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:597)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:216)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:490)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:174)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:141)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 22 more
+
+2026-12-07T22:59:55.712+05:30  WARN 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/PATIENTSERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+2026-12-07T22:59:55.713+05:30  WARN 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002 - registration failed Cannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-12-07T22:59:55.744+05:30  WARN 5200 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.discovery.InstanceInfoReplicator     : There was a problem with the instance info replicator
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-12-07T22:59:56.086+05:30  INFO 5200 --- [PatientService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-12-07T22:59:56.176+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T22:59:56.184+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-07T22:59:56.198+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-07T22:59:56.199+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2026-12-07T22:59:59.213+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2026-12-07T22:59:59.228+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] c.n.d.s.t.d.RedirectingEurekaHttpClient  : Request execution error. endpoint=DefaultEndpoint{ serviceUrl='http://localhost:8761/eureka/}, exception=I/O error on DELETE request for "http://localhost:8761/eureka/apps/PATIENTSERVICE/chandu:PatientService:2002": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information stacktrace=org.springframework.web.client.ResourceAccessException: I/O error on DELETE request for "http://localhost:8761/eureka/apps/PATIENTSERVICE/chandu:PatientService:2002": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+	at org.springframework.web.client.RestTemplate.createResourceAccessException(RestTemplate.java:926)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:906)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:841)
+	at org.springframework.web.client.RestTemplate.exchange(RestTemplate.java:702)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateEurekaHttpClient.cancel(RestTemplateEurekaHttpClient.java:100)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.executeOnNewServer(RedirectingEurekaHttpClient.java:121)
+	at com.netflix.discovery.shared.transport.decorator.RedirectingEurekaHttpClient.execute(RedirectingEurekaHttpClient.java:80)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:120)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74)
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76)
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71)
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919)
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195)
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389)
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:686)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:643)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1368)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:602)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1361)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1219)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1180)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin.shutdown(SpringApplicationAdminMXBeanRegistrar.java:160)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at sun.reflect.misc.Trampoline.invoke(MethodUtil.java:72)
+	at jdk.internal.reflect.GeneratedMethodAccessor25.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:262)
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193)
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175)
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:117)
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:54)
+	at java.management/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:237)
+	at java.management/com.sun.jmx.mbeanserver.PerInterface.invoke(PerInterface.java:138)
+	at java.management/com.sun.jmx.mbeanserver.MBeanSupport.invoke(MBeanSupport.java:252)
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1472)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405)
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.invoke(RMIConnectionImpl.java:829)
+	at java.base/jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:587)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:828)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:705)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:704)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: org.apache.hc.client5.http.HttpHostConnectException: Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:597)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:216)
+	at org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:490)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)
+	at org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)
+	at org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:150)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:113)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)
+	at org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:174)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:87)
+	at org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at org.apache.hc.client5.http.classic.HttpClient.executeOpen(HttpClient.java:183)
+	at org.springframework.http.client.HttpComponentsClientHttpRequest.executeInternal(HttpComponentsClientHttpRequest.java:99)
+	at org.springframework.http.client.AbstractStreamingClientHttpRequest.executeInternal(AbstractStreamingClientHttpRequest.java:71)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:117)
+	at org.springframework.cloud.netflix.eureka.http.RestTemplateTransportClientFactory.lambda$restTemplate$3(RestTemplateTransportClientFactory.java:141)
+	at org.springframework.http.client.InterceptingClientHttpRequest$InterceptingRequestExecution.execute(InterceptingClientHttpRequest.java:88)
+	at org.springframework.http.client.InterceptingClientHttpRequest.executeInternal(InterceptingClientHttpRequest.java:72)
+	at org.springframework.http.client.AbstractBufferingClientHttpRequest.executeInternal(AbstractBufferingClientHttpRequest.java:48)
+	at org.springframework.http.client.AbstractClientHttpRequest.execute(AbstractClientHttpRequest.java:81)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:900)
+	... 75 more
+
+2026-12-07T22:59:59.229+05:30  WARN 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/PATIENTSERVICE/chandu:PatientService:2002": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: no further information
+2026-12-07T22:59:59.230+05:30 ERROR 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/chandu:PatientService:2002 - de-registration failedCannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919) ~[eureka-client-2.0.4.jar:2.0.4]
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900) ~[eureka-client-2.0.4.jar:2.0.4]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389) ~[spring-cloud-context-4.2.0.jar:4.2.0]
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136) ~[spring-cloud-context-4.2.0.jar:4.2.0]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:686) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:643) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1368) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:602) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1361) ~[spring-beans-6.2.2.jar:6.2.2]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1219) ~[spring-context-6.2.2.jar:6.2.2]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1180) ~[spring-context-6.2.2.jar:6.2.2]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174) ~[spring-boot-3.4.2.jar:3.4.2]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126) ~[spring-context-6.2.2.jar:6.2.2]
+	at org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin.shutdown(SpringApplicationAdminMXBeanRegistrar.java:160) ~[spring-boot-3.4.2.jar:3.4.2]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at sun.reflect.misc.Trampoline.invoke(MethodUtil.java:72) ~[na:na]
+	at jdk.internal.reflect.GeneratedMethodAccessor25.invoke(Unknown Source) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at java.base/sun.reflect.misc.MethodUtil.invoke(MethodUtil.java:262) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:193) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.ConvertingMethod.invokeWithOpenReturn(ConvertingMethod.java:175) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:117) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MXBeanIntrospector.invokeM2(MXBeanIntrospector.java:54) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MBeanIntrospector.invokeM(MBeanIntrospector.java:237) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.PerInterface.invoke(PerInterface.java:138) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.MBeanSupport.invoke(MBeanSupport.java:252) ~[na:na]
+	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814) ~[na:na]
+	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doOperation(RMIConnectionImpl.java:1472) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl$PrivilegedOperation.run(RMIConnectionImpl.java:1310) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.doPrivilegedOperation(RMIConnectionImpl.java:1405) ~[na:na]
+	at java.management.rmi/javax.management.remote.rmi.RMIConnectionImpl.invoke(RMIConnectionImpl.java:829) ~[na:na]
+	at java.base/jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:712) ~[na:na]
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:587) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:828) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:705) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399) ~[na:na]
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:704) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-12-07T22:59:59.240+05:30  INFO 5200 --- [PatientService] [RMI TCP Connection(119)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
